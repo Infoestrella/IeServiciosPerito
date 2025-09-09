@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<view>
+    <columns>
+        <column name="reference" order="102">
+            <widget type="text" fieldname="reference" maxlegth="30"/>
+        </column>
+        <column name="type" order="112" display="none" overwrite="true">
+            <widget type="select" fieldname="idtipo">
+                <values source="serviciosat_tipos" fieldcode="id" fieldtitle="name"/>
+            </widget>
+        </column>
+        <column name="machine" order="130" display="none" overwrite="true">
+            <widget type="autocomplete" fieldname="idmaquina">
+                <values source="serviciosat_maquinas" fieldcode="idmaquina" fieldtitle="nombre"/>
+            </widget>
+        </column>
+        <column name="description" order="150" display="none" overwrite="true">
+            <widget type="textarea" fieldname="descripcion"/>
+        </column>
+        <column name="date" display="left" order="200" overwrite="true">
+            <widget type="date" fieldname="fecha"/>
+        </column>
+        <column name="close-date" order="201">
+            <widget type="date" fieldname="closedate" required="true"/>
+        </column>
+    </columns>
+</view>

@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<view>
+    <columns>
+        <group name="data" numcolumns="12">
+            <column name="reference" order="102">
+                <widget type="text" fieldname="reference" maxlegth="30"/>
+            </column>
+            <column name="phone" order="110" display="none" overwrite="true">
+                <widget type="text" fieldname="telefono1" maxlegth="30"/>
+            </column>
+            <column name="phone2" order="120" display="none" overwrite="true">
+                <widget type="text" fieldname="telefono2" maxlegth="30"/>
+            </column>
+            <column name="machine" title="machine" order="130" display="none" overwrite="true">
+                <widget type="autocomplete" fieldname="idmaquina" onclick="EditMaquinaAT">
+                    <values source="serviciosat_maquinas" fieldcode="idmaquina" fieldtitle="nombre"/>
+                </widget>
+            </column>
+            <column name="close-date" order="171">
+                <widget type="date" fieldname="closedate"/>
+            </column>
+            <column name="hour" order="180" display="none" overwrite="true">
+                <widget type="time" fieldname="hora" required="true"/>
+            </column>
+        </group>
+        <group name="notes" numcolumns="12" overwrite="true">
+            <column name="observations" numcolumns="12" order="130">
+                <widget type="textarea" fieldname="observaciones" rows="6"/>
+            </column>
+        </group>
+        <group name="more" numcolumns="12" overwrite="true">
+            <column name="net" order="160" numcolumns="3">
+                <widget type="money" fieldname="neto"/>
+            </column>
+        </group>
+    </columns>
+</view>
