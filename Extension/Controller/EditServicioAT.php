@@ -9,19 +9,20 @@ class EditServicioAT
     public function createViews(): Closure
     {
         return function(){
-
             $this->addButton('EditServicioAT', [
                 'action' => 'make-invoice',
                 'color' => 'warning',
                 'confirm' => true,
                 'icon' => 'fa-solid fa-magic',
-                'label' => 'Hacer pedido'
+                'label' => 'make-invoice'
             ]);
                             
             unset($this->views['EditServicioCategoriaAT']);
+            unset($this->views['EditTrabajoAT']);
             unset($this->views['EditServicioCheckAT']);
             unset($this->views['EditCrmNota']);
-            unset($this->views['ListFacturaCliente']);
+            unset($this->views['ListAlbaranCliente']);
+            unset($this->views['ListPresupuestoCliente']);
         };
     }
 }

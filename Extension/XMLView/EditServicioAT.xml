@@ -22,6 +22,11 @@
             <column name="hour" order="180" display="none" overwrite="true">
                 <widget type="time" fieldname="hora" required="true"/>
             </column>
+            <column name="type" numcolumns="2" order="190" display="none" overwrite="true" >
+                <widget type="select" fieldname="idtipo">
+                    <values source="serviciosat_tipos" fieldcode="id" fieldtitle="name"/>
+                </widget>
+            </column>
         </group>
         <group name="notes" numcolumns="12" overwrite="true">
             <column name="observations" numcolumns="12" order="130">
